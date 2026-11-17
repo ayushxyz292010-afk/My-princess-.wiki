@@ -1,0 +1,587 @@
+Welcome to the My-princess- wiki!
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#001b3d">
+<title>Happy Princess Day Khushi 👑</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #ffc1dc, #ffe6f0, #f7b7d5);
+  font-family: Georgia, serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  padding: 30px 22px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(145deg, #00152f, #003566, #001b3d);
+  border: 2px solid #b9dcff;
+  border-radius: 28px;
+  box-shadow: 0 15px 45px rgba(0, 20, 50, 0.35);
+  position: relative;
+  z-index: 2;
+  animation: cardEnter 1s ease;
+}
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.crown {
+  font-size: 65px;
+  display: inline-block;
+  animation: crownFloat 2s infinite ease-in-out;
+}
+
+@keyframes crownFloat {
+  0%, 100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-12px) rotate(5deg); }
+}
+
+h1 {
+  color: #ffafd4;
+  font-size: 29px;
+  margin: 15px 0;
+  text-shadow: 0 0 12px #ff69b4;
+}
+
+.intro {
+  color: #e5f1ff;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.flower {
+  font-size: 35px;
+  margin: 18px 0;
+  animation: flowerMove 3s infinite ease-in-out;
+}
+
+@keyframes flowerMove {
+  0%, 100% { transform: rotate(-10deg) scale(1); }
+  50% { transform: rotate(10deg) scale(1.2); }
+}
+
+button {
+  padding: 14px 27px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #ff69a8, #ffc1dc);
+  color: #142c50;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  box-shadow: 0 0 20px #ff8cbd80;
+  animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+#letter {
+  display: none;
+  margin-top: 25px;
+  padding: 22px 16px;
+  background: linear-gradient(145deg, #092d52, #104575);
+  border: 1px solid #a5d5ff;
+  border-radius: 20px;
+  color: white;
+  line-height: 1.9;
+  text-align: center;
+}
+
+#letter.show {
+  display: block;
+  animation: letterOpen 1s ease;
+}
+
+@keyframes letterOpen {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+#letter h2 {
+  color: #ffafd4;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+#letter p {
+  font-size: 16px;
+}
+
+.love {
+  color: #ffafd4;
+  font-weight: bold;
+}
+
+.footer {
+  margin-top: 22px;
+  color: #ffb6d5;
+  font-size: 14px;
+}
+
+.floating {
+  position: fixed;
+  bottom: -40px;
+  z-index: 1;
+  pointer-events: none;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% { opacity: 1; }
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+  <div class="crown">👑</div>
+
+  <h1>Happy Princess Day 💗</h1>
+
+  <p class="intro">
+    A special surprise for my special princess! 🥹
+    <br>
+    You deserve all the happiness in this world.
+    <br>
+    Today is all about YOU, Khushi! 💕
+  </p>
+
+  <div class="flower">🌸</div>
+
+  <button type="button" id="openButton" onclick="openLetter()">
+    Open Your Surprise 💌
+  </button>
+
+  <section id="letter">
+    <h2>Meri Pyari Khushi Ji 💗</h2>
+
+    <p>
+      Meri wife, My mommy 🫣
+
+      <br><br>
+
+      Wish you Happy Princess Day meri jaan 💕
+
+      <br><br>
+
+      Aapki saari manokamna puri ho aur aap meri ho 🥺
+
+      <br><br>
+
+      Aap bas mera haath kabhi mat chhorna,
+      chahe kuch bhi ho, kaise bhi problem ho,
+      kitna hi bura waqt ho, main sab theek kar dunga.
+
+      <br><br>
+
+      Aur apne face pe smile hamesha rakha karo 🙃
+      Cute lagti ho!
+
+      <br><br>
+
+      <span class="love">
+        I love 💕 you meri babu 💝
+      </span>
+
+      <br><br>
+
+      <span class="love">
+        Forever Yours,<br>
+        Aapka Mr. Chirkut 👑
+      </span>
+    </p>
+  </section>
+
+  <div class="footer">
+    Made with love, just for you 💖
+  </div>
+
+</main>
+
+<script>
+"use strict";
+
+function createHeart() {
+  const heart = document.createElement("div");
+  const symbols = ["💗", "💕", "❤️", "✨", "🌸", "💖"];
+
+  heart.className = "floating";
+  heart.textContent =
+    symbols[Math.floor(Math.random() * symbols.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  heart.style.animationDuration = (5 + Math.random() * 4) + "s";
+
+  document.body.appendChild(heart);
+
+  heart.addEventListener("animationend", function () {
+    heart.remove();
+  });
+}
+
+function openLetter() {
+  const letter = document.getElementById("letter");
+  const button = document.getElementById("openButton");
+
+  if (!letter || !button) return;
+
+  if (!letter.classList.contains("show")) {
+    letter.classList.add("show");
+    button.textContent = "Your Surprise Is Open 💗";
+
+    for (let i = 0; i < 20; i++) {
+      setTimeout(createHeart, i * 100);
+    }
+  }
+}
+
+setInterval(createHeart, 650);
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#001b3d">
+<title>Happy Princess Day Khushi 👑</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #ffc1dc, #ffe6f0, #f7b7d5);
+  font-family: Georgia, serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  padding: 30px 22px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(145deg, #00152f, #003566, #001b3d);
+  border: 2px solid #b9dcff;
+  border-radius: 28px;
+  box-shadow: 0 15px 45px rgba(0, 20, 50, 0.35);
+  position: relative;
+  z-index: 2;
+  animation: cardEnter 1s ease;
+}
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.crown {
+  font-size: 65px;
+  display: inline-block;
+  animation: crownFloat 2s infinite ease-in-out;
+}
+
+@keyframes crownFloat {
+  0%, 100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-12px) rotate(5deg); }
+}
+
+h1 {
+  color: #ffafd4;
+  font-size: 29px;
+  margin: 15px 0;
+  text-shadow: 0 0 12px #ff69b4;
+}
+
+.intro {
+  color: #e5f1ff;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.flower {
+  font-size: 35px;
+  margin: 18px 0;
+  animation: flowerMove 3s infinite ease-in-out;
+}
+
+@keyframes flowerMove {
+  0%, 100% { transform: rotate(-10deg) scale(1); }
+  50% { transform: rotate(10deg) scale(1.2); }
+}
+
+button {
+  padding: 14px 27px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #ff69a8, #ffc1dc);
+  color: #142c50;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  box-shadow: 0 0 20px #ff8cbd80;
+  animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+#letter {
+  display: none;
+  margin-top: 25px;
+  padding: 22px 16px;
+  background: linear-gradient(145deg, #092d52, #104575);
+  border: 1px solid #a5d5ff;
+  border-radius: 20px;
+  color: white;
+  line-height: 1.9;
+  text-align: center;
+}
+
+#letter.show {
+  display: block;
+  animation: letterOpen 1s ease;
+}
+
+@keyframes letterOpen {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+#letter h2 {
+  color: #ffafd4;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+#letter p {
+  font-size: 16px;
+}
+
+.love {
+  color: #ffafd4;
+  font-weight: bold;
+}
+
+.footer {
+  margin-top: 22px;
+  color: #ffb6d5;
+  font-size: 14px;
+}
+
+.floating {
+  position: fixed;
+  bottom: -40px;
+  z-index: 1;
+  pointer-events: none;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% { opacity: 1; }
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+  <div class="crown">👑</div>
+
+  <h1>Happy Princess Day 💗</h1>
+
+  <p class="intro">
+    A special surprise for my special princess! 🥹
+    <br>
+    You deserve all the happiness in this world.
+    <br>
+    Today is all about YOU, Khushi! 💕
+  </p>
+
+  <div class="flower">🌸</div>
+
+  <button type="button" id="openButton" onclick="openLetter()">
+    Open Your Surprise 💌
+  </button>
+
+  <section id="letter">
+    <h2>Meri Pyari Khushi Ji 💗</h2>
+
+    <p>
+      Meri wife, My mommy 🫣
+
+      <br><br>
+
+      Wish you Happy Princess Day meri jaan 💕
+
+      <br><br>
+
+      Aapki saari manokamna puri ho aur aap meri ho 🥺
+
+      <br><br>
+
+      Aap bas mera haath kabhi mat chhorna,
+      chahe kuch bhi ho, kaise bhi problem ho,
+      kitna hi bura waqt ho, main sab theek kar dunga.
+
+      <br><br>
+
+      Aur apne face pe smile hamesha rakha karo 🙃
+      Cute lagti ho!
+
+      <br><br>
+
+      <span class="love">
+        I love 💕 you meri babu 💝
+      </span>
+
+      <br><br>
+
+      <span class="love">
+        Forever Yours,<br>
+        Aapka Mr. Chirkut 👑
+      </span>
+    </p>
+  </section>
+
+  <div class="footer">
+    Made with love, just for you 💖
+  </div>
+
+</main>
+
+<script>
+"use strict";
+
+function createHeart() {
+  const heart = document.createElement("div");
+  const symbols = ["💗", "💕", "❤️", "✨", "🌸", "💖"];
+
+  heart.className = "floating";
+  heart.textContent =
+    symbols[Math.floor(Math.random() * symbols.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  heart.style.animationDuration = (5 + Math.random() * 4) + "s";
+
+  document.body.appendChild(heart);
+
+  heart.addEventListener("animationend", function () {
+    heart.remove();
+  });
+}
+
+function openLetter() {
+  const letter = document.getElementById("letter");
+  const button = document.getElementById("openButton");
+
+  if (!letter || !button) return;
+
+  if (!letter.classList.contains("show")) {
+    letter.classList.add("show");
+    button.textContent = "Your Surprise Is Open 💗";
+
+    for (let i = 0; i < 20; i++) {
+      setTimeout(createHeart, i * 100);
+    }
+  }
+}
+
+setInterval(createHeart, 650);
+</script>
+
+</body>
+</html>
